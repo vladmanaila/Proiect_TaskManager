@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  background: linear-gradient(
+    135deg,
+    #ecece8,
+    #e4ece4,
+    #dcf4dc,
+    #ecece4,
+    #ece4e4,
+    #ebf4e3
+  );
+  background-size: 400% 400%;
+  animation: gradientFade 15s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+@keyframes gradientFade {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.login-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem;
+  background-color: rgba(255, 255, 255, 0.85);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 1.8rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 0.7rem;
+  margin-bottom: 0.6rem;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.login-container input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 1.2rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-container button:hover {
+  background-color: #0056b3;
+}
+
+.login-container p {
+  color: red;
+  margin-top: 1rem;
+}
+
+.corner-logo {
+  position: absolute;
+  top: -70px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 275px;
+  height: auto;
+  opacity: 0.8;
+}
+
+.signup-button {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background-color: white;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: background-color 0.3s ease;
+  z-index: 1000;
+}
+
+.signup-button button {
+  all: unset;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  display: block;
+}
+
+.signup-button:hover {
+  background-color: #f0f0f0;
+}

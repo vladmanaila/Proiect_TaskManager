@@ -1,0 +1,261 @@
+.dashboard {
+  padding: 2rem;
+  font-family: sans-serif;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profile-button {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.dashboard-body {
+  margin-top: -20rem;
+  display: flex;
+  gap: 2rem;
+}
+
+.add-list-button {
+  background-color: #444;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  height: 100px;
+  width: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+
+  margin-top: 25%;
+}
+
+.add-list-button:hover {
+  background-color: #333;
+}
+
+
+.todo-lists-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  width: 100%;
+  max-width: 1000px;
+}
+
+.todo-list-box {
+  background: #6e5d6b;
+  border: 1px solid #ccc;
+  padding: 1rem;
+  border-radius: 8px;
+  height: 175px;
+  width: 175px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  color:#f5f5f5;
+}
+.todo-list-box:hover {
+  transform: translateY(-4px);
+}
+
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.modal input {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.menu-button {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: #f5f5f5;
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.menu-dropdown {
+  position: absolute;
+  top: 30px;
+  right: 6px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem;
+  min-width: 120px;
+}
+
+.menu-dropdown button {
+  background: none;
+  border: none;
+  padding: 0.4rem 0.5rem;
+  text-align: left;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.menu-dropdown button:hover {
+  background-color: #f0f0f0;
+}
+
+.members-dropdown {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.members-dropdown h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.members-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.members-list li {
+  margin-bottom: 8px;
+}
+
+.members-list button {
+  width: 100%;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #f0f0f0;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  text-align: left;
+}
+
+.members-list button:hover {
+  background-color: #e0e0e0;
+}
+
+.close-members-btn {
+  margin-top: 16px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+}
+
+.close-members-btn:hover {
+  background-color: #0056b3;
+}
+
+.profile-container {
+  position: fixed;
+  bottom: 60px; /* puțin deasupra butonului logout */
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: transparent; /* fără fundal */
+  z-index: 1000;
+}
+
+.profile-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 20px;
+  user-select: none;
+}
+
+.profile-name {
+  font-weight: 800;
+  color: #333;
+  user-select: none;
+}
+
+.logout-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: background-color 0.3s ease;
+}
+
+.logout-button:hover {
+  background-color: #e04343;
+}
